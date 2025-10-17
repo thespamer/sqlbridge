@@ -1,0 +1,3 @@
+"""
+SQLBridge test suite.
+"""

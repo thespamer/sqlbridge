@@ -1,0 +1,5 @@
+# SQLBridge - Dependências de Produção
+# Nenhuma dependência externa necessária!
+# SQLBridge funciona apenas com Python padrão.
+
+# Para desenvolvimento, instale com: pip install -e ".[dev]"
